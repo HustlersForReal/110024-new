@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { areaProfiles } from '@/lib/data';
 import { blogs } from '@/lib/blogs';
 import { absoluteUrl } from '@/lib/seo';
+import { solutionSlugs } from '@/lib/solutions-data';
 
 /**
  * Native Next.js App Router sitemap. No hand-maintained XML, no hardcoded URL
@@ -64,6 +65,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  const solutionRoutes: MetadataRoute.Sitemap = solutionSlugs.map((slug) => ({
+    url: absoluteUrl(`/solutions/${slug}`),
+    lastModified: now,
+    changeFrequency: 'monthly',
+    priority: 0.6,
+  }));
+
   const areaRoutes: MetadataRoute.Sitemap = areaProfiles.map((area) => ({
     url: absoluteUrl(`/area/${area.slug}`),
     lastModified: now,
@@ -78,5 +86,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...areaRoutes, ...blogRoutes];
+  return [...staticRoutes, ...solutionRoutes, ...areaRoutes, ...blogRoutes];
 }

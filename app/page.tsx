@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
 import { Hero } from '@/components/Hero';
+import { BenefitsStrip } from '@/components/BenefitsStrip';
 import { FeaturedProperties } from '@/components/FeaturedProperties';
 import { WhatIs110024 } from '@/components/WhatIs110024';
 import { Explore110024 } from '@/components/Explore110024';
@@ -31,6 +32,7 @@ export default function Home() {
       <WhatIs110024 />
       <SaveMyMoney />
       <OurServices />
+      <BenefitsStrip />
       <Explore110024 />
       <OriginStoryTeaser />
       {/* <StrategicPartnerships /> */}
