@@ -7,6 +7,8 @@ import { WhatIs110024 } from '@/components/WhatIs110024';
 import { Explore110024 } from '@/components/Explore110024';
 import { OriginStoryTeaser } from '@/components/OriginStoryTeaser';
 import { OurServices } from '@/components/OurServices';
+import { CustomizedDeeds } from '@/components/CustomizedDeeds';
+import { ServicesAtAGlance } from '@/components/ServicesAtAGlance';
 import { SaveMyMoney } from '@/components/SaveMyMoney';
 // TODO: re-enable. Section is temporarily hidden on the homepage.
 // import { StrategicPartnerships } from '@/components/StrategicPartnerships';
@@ -32,6 +34,8 @@ export default function Home() {
       <WhatIs110024 />
       <SaveMyMoney />
       <OurServices />
+      <CustomizedDeeds />
+      <ServicesAtAGlance />
       <BenefitsStrip />
       <Explore110024 />
       <OriginStoryTeaser />

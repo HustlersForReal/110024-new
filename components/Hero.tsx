@@ -3,9 +3,10 @@
 import { useEffect, useState, useRef } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { Search, MapPin, Send, Plus, Briefcase, Gift } from 'lucide-react';
+import { Search, MapPin, Send, Plus, Briefcase, Building2 } from 'lucide-react';
 import { areaProfiles } from '@/lib/data';
 import { ServicesMarquee } from './ServicesMarquee';
+import { WhatsAppLink } from './WhatsAppLink';
 
 const locations = [
   'Lajpat Nagar 1', 'Lajpat Nagar 2', 'Lajpat Nagar 3', 'Lajpat Nagar 4',
@@ -13,7 +14,7 @@ const locations = [
   'Vikram Vihar', 'Amar Colony', 'Dayanand Colony', 'Double Storey',
   'Old Double Storey', 'Nirmal Puri', 'Vinoba Puri', 'Kasturba Niketan',
   'Jal Vihar', 'Gulabi Bagh Railway Colony', 'Central Market',
-  "3C's Mall / Competent Cine Court", 'Defence Colony C Block Market',
+  '3CS', 'Defence Colony C Block Market',
   'Krishna Market', 'Amar Colony Market', 'Gupta Market',
 ];
 
@@ -42,11 +43,10 @@ export function Hero() {
         </div>
         <div className="mt-6 flex justify-center sm:mt-8">
           <Link
-            href="/#services"
-            className="inline-flex items-center gap-1.5 border border-gold-accent/70 bg-white/5 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-gold-accent hover:text-primary-navy sm:text-xs"
+            href="/#services-at-a-glance"
+            className="border border-gold-accent/70 bg-white/5 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.12em] text-gold-accent transition-colors hover:bg-gold-accent hover:text-primary-navy sm:text-xs"
           >
-            <Briefcase className="h-3.5 w-3.5" />
-            Our Services
+            Explore Our Services
           </Link>
         </div>
       </div>
@@ -344,14 +344,20 @@ function Chips() {
         <Send className="w-3.5 h-3.5" />
         Submit Your Requirement
       </button>
-      {/* Scrolls to the "Your One Stop Shop For Everything Property." section. */}
       <button
-        onClick={() => router.push('/#one-stop-shop')}
+        onClick={() => router.push('/authority-wise-services')}
         className="inline-flex items-center gap-1.5 px-4 py-2 sm:px-5 sm:py-2.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 backdrop-blur-md text-white hover:text-white text-xs sm:text-sm font-medium transition-all duration-200"
       >
-        <Gift className="w-3.5 h-3.5" />
-        Special Offers
+        <Building2 className="w-3.5 h-3.5" />
+        Government Approvals
       </button>
+      <WhatsAppLink
+        message="Hello 110024.com, I Want To Get A Private Consultation."
+        className="inline-flex items-center gap-1.5 px-4 py-2 sm:px-5 sm:py-2.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 backdrop-blur-md text-white hover:text-white text-xs sm:text-sm font-medium transition-all duration-200"
+      >
+        <Briefcase className="w-3.5 h-3.5" />
+        Get Private Consultation
+      </WhatsAppLink>
     </div>
   );
 }

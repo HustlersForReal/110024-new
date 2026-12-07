@@ -23,7 +23,7 @@ const locations = [
   'Jal Vihar',
   'Gulabi Bagh Railway Colony',
   'Central Market',
-  "3C's Mall / Competent Cine Court",
+  '3CS',
   'Defence Colony C Block Market',
   'Krishna Market',
   'Amar Colony Market',

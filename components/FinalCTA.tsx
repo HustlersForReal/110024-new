@@ -1,17 +1,22 @@
 'use client';
 
+import { useState } from 'react';
 import Link from 'next/link';
-import { MessageCircle } from 'lucide-react';
+import { MessageCircle, X } from 'lucide-react';
 import { site } from '@/lib/site';
 
+const OTHER_PORTAL = 'https://eastofkailash.com';
+
 export function FinalCTA() {
+  const [leaveOpen, setLeaveOpen] = useState(false);
+
   return (
     <section className="py-16 sm:py-20 md:py-28 bg-primary-navy text-center relative overflow-hidden">
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-4xl opacity-[0.03] pointer-events-none">
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-gold-accent rounded-full blur-3xl"></div>
         <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-white rounded-full blur-3xl"></div>
       </div>
-      
+
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 sm:mb-6 leading-tight tracking-tight">
           Looking for Property in 110024?
@@ -36,7 +41,58 @@ export function FinalCTA() {
             Talk to an Expert
           </a>
         </div>
+
+        <div className="mt-10 border-t border-white/20 pt-8">
+          <p className="text-base font-bold text-white sm:text-lg">
+            Looking For Property Or Property Services In East of Kailash?
+          </p>
+          <p className="mx-auto mt-2 max-w-2xl text-sm text-light-navy/60 sm:text-base">
+            Our sister portal covers East of Kailash, DDA flats and Pincode 110065.
+          </p>
+          <button
+            type="button"
+            onClick={() => setLeaveOpen(true)}
+            className="mt-5 border-2 border-gold-accent px-8 py-3 text-sm font-bold uppercase tracking-wider text-gold-accent transition-colors hover:bg-gold-accent hover:text-primary-navy"
+          >
+            Visit EastOfKailash.com
+          </button>
+        </div>
       </div>
+
+      {leaveOpen && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
+          <div className="absolute inset-0 bg-black/70" onClick={() => setLeaveOpen(false)} />
+          <div className="relative w-full max-w-md border-[3px] border-primary-navy bg-white p-6 text-center sm:p-8">
+            <button
+              type="button"
+              onClick={() => setLeaveOpen(false)}
+              className="absolute right-3 top-3 text-secondary-text hover:text-primary-navy"
+              aria-label="Close"
+            >
+              <X className="h-5 w-5" />
+            </button>
+            <h3 className="text-lg font-extrabold text-primary-navy sm:text-xl">
+              You are about to leave {site.name}
+            </h3>
+            <p className="mt-3 text-sm text-secondary-text">You will be visiting EastOfKailash.com.</p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <button
+                type="button"
+                onClick={() => setLeaveOpen(false)}
+                className="flex-1 border-[3px] border-primary-navy px-4 py-3 text-sm font-bold uppercase tracking-wider text-primary-navy transition-colors hover:bg-page-bg"
+              >
+                Stay Here
+              </button>
+              <a
+                href={OTHER_PORTAL}
+                className="flex-1 border-[3px] border-primary-navy bg-gold-accent px-4 py-3 text-sm font-bold uppercase tracking-wider text-primary-navy transition-colors hover:bg-primary-navy hover:text-white"
+              >
+                Continue
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 }
