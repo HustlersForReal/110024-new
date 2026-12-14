@@ -14,17 +14,17 @@ export function Insights() {
   return (
     <section className="py-10 sm:py-20 md:py-24 lg:py-32 bg-white overflow-x-clip">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 sm:mb-14 gap-3 sm:gap-6">
-          <div className="max-w-2xl min-w-0">
-            <span className="text-gold-accent font-semibold tracking-widest uppercase text-[11px] sm:text-xs mb-2 sm:mb-4 block">Knowledge</span>
+        <div className="mb-8 flex flex-col gap-3 sm:mb-14 sm:gap-6">
+          <div className="mx-auto max-w-2xl min-w-0 text-center">
+            <span className="text-gold-accent font-semibold tracking-widest uppercase text-sm sm:text-base mb-2 sm:mb-4 block">Knowledge</span>
             <h2 className="text-[28px] leading-[1.15] sm:text-4xl md:text-5xl font-bold text-primary-navy mb-2 sm:mb-4 tracking-tight">
-              Insights from 110024
+              The Blogs
             </h2>
             <p className="text-secondary-text text-sm sm:text-lg leading-relaxed">
               Market trends, locality guides, and property updates from South Delhi&apos;s premier postcode.
             </p>
           </div>
-          <Link href="/blogs" className="inline-flex items-center gap-2 text-primary-navy font-semibold text-sm sm:text-base hover:text-gold-accent transition-colors group shrink-0">
+          <Link href="/blogs" className="mx-auto inline-flex items-center gap-2 text-primary-navy font-semibold text-sm sm:text-base hover:text-gold-accent transition-colors group">
             View All Insights
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
@@ -42,6 +42,9 @@ export function Insights() {
                   className="object-cover group-hover:scale-[1.03] transition-transform duration-700"
                   referrerPolicy="no-referrer"
                 />
+                <div className="absolute bottom-0 right-0 bg-primary-navy px-2.5 py-1">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-white">4 Min Read</span>
+                </div>
                 <div className="absolute top-0 left-0 bg-gold-accent px-2.5 sm:px-3 py-1 sm:py-1.5 max-w-full">
                   <span className="text-primary-navy text-[10px] sm:text-[11px] font-bold uppercase tracking-widest whitespace-nowrap">
                     {blog.category}

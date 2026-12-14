@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { pageMetadata } from '@/lib/seo';
 import { Hero } from '@/components/Hero';
+import { LocalStory } from '@/components/LocalStory';
 import { BenefitsStrip } from '@/components/BenefitsStrip';
 import { FeaturedProperties } from '@/components/FeaturedProperties';
 import { WhatIs110024 } from '@/components/WhatIs110024';
@@ -9,6 +10,7 @@ import { OriginStoryTeaser } from '@/components/OriginStoryTeaser';
 import { OurServices } from '@/components/OurServices';
 import { CustomizedDeeds } from '@/components/CustomizedDeeds';
 import { ServicesAtAGlance } from '@/components/ServicesAtAGlance';
+import { ExpertGuideCTA } from '@/components/ExpertGuideCTA';
 import { SaveMyMoney } from '@/components/SaveMyMoney';
 // TODO: re-enable. Section is temporarily hidden on the homepage.
 // import { StrategicPartnerships } from '@/components/StrategicPartnerships';
@@ -30,13 +32,15 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <LocalStory />
       <FeaturedProperties />
       <WhatIs110024 />
       <SaveMyMoney />
       <OurServices />
+      <BenefitsStrip />
       <CustomizedDeeds />
       <ServicesAtAGlance />
-      <BenefitsStrip />
+      <ExpertGuideCTA />
       <Explore110024 />
       <OriginStoryTeaser />
       {/* <StrategicPartnerships /> */}

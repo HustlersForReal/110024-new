@@ -16,7 +16,7 @@ export function Explore110024() {
             Explore Pincode 110024
           </h2>
           <p className="text-secondary-text text-base sm:text-lg">
-            Discover the neighbourhoods, markets and residential pockets that make 110024 unique.
+            Discover the neighbourhoods, markets, residential pockets and every locality that comes under New Delhi - 110024.
           </p>
         </div>
 

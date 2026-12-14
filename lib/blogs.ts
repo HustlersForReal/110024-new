@@ -27,7 +27,7 @@ export const blogs: Blog[] = [
     image: '/110024-images/defence-colony/001.jpeg',
     excerpt:
       'Defence Colony sits in Category B at Rs 2.46 lakh per sq m while Lajpat Nagar sits in Category C at Rs 1.60 lakh. Here is how Delhi\u2019s circle-rate system really works. And what it adds to your stamp-duty bill.',
-    readTime: '9 min read',
+    readTime: '4 min read',
     content: [
       {
         type: 'p',
@@ -95,7 +95,7 @@ export const blogs: Blog[] = [
     image: '/110024-images/lajpat-nagar-3/001.jpeg',
     excerpt:
       'Built in 1951 on Zamrudpur village land for Partition refugees, named after Lala Lajpat Rai, how 100 sq yd barracks became one of South Delhi\u2019s most expensive postcodes.',
-    readTime: '10 min read',
+    readTime: '4 min read',
     content: [
       {
         type: 'p',
@@ -167,7 +167,7 @@ export const blogs: Blog[] = [
     image: '/110024-images/amar-colony/001.jpeg',
     excerpt:
       'Delhi allows stilt parking plus four floors up to 17.5 metres. But FAR slabs, dwelling-unit caps and sanctioned plans decide what you can actually own, a practical checklist for 110024 buyers.',
-    readTime: '9 min read',
+    readTime: '4 min read',
     content: [
       {
         type: 'p',
